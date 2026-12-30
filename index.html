@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>つくしファーム｜遠野の農家民宿</title>
+<meta name="description" content="岩手県遠野市附馬牛町の農家民宿、つくしファーム。1日1組・5名まで、愛犬も一緒に泊まれます（犬は無料）。ブルーベリー農園を併設し、1泊2食9,000円（税込）。ご予約・お問い合わせはメールでどうぞ。">
+<meta name="theme-color" content="#1f243e">
+<meta property="og:title" content="つくしファーム｜遠野の農家民宿">
+<meta property="og:description" content="遠野に、犬と泊まる家がある。1日1組・5名まで、犬は無料。ブルーベリー農園のある農家民宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1591225757875-f82526401ec3?q=58&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%231f243e'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23e2e6ee' font-family='serif'%3Eつ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Maru+Gothic:wght@900&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "つくしファーム",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "岩手県",
+    "addressLocality": "遠野市",
+    "streetAddress": "附馬牛町下附馬牛5地割60番地2"
+  },
+  "email": "tukushi-farm@tonotv.com"
+}
+</script>
+<style>
+/* 色・文字・余白の一元管理（熟した実・実の白い粉・犬の毛色） */
+:root {
+  --color-base: #1f243e;
+  --color-paper: #fbfbfd;
+  --color-tint: #e2e6ee;
+  --color-accent: #a34d1b;
+  --line-dark: rgba(31, 36, 62, .4);
+  --line-light: rgba(251, 251, 253, .4);
+  --font-heading: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --size-name: min(22.4vw, 10.4svh);
+  --size-price: min(112px, 28vw);
+  --size-l: min(32px, 8vw);
+  --size-s: 24px;
+  --size-body: 16px;
+  --size-note: 12px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --space-7: 120px;
+  --section: 96px;
+  --gutter: 20px;
+  --radius: 12px;
+  --photo-tone: saturate(.9) contrast(1.04);
+}
+@media (min-width: 768px) {
+  :root { --size-name: min(13vw, 12svh); --size-price: 144px; --size-l: 44px; --section: 120px; --gutter: 40px; }
+}
+@media (min-width: 1024px) {
+  :root { --size-name: min(13.2vw, 22svh); --size-price: 176px; }
+}
+
+/* 基本 */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-base); font: 400 var(--size-body)/1.8 var(--font-body); overflow-wrap: anywhere; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 400; line-height: 1.4; letter-spacing: .08em; }
+h3 { font-size: var(--size-s); }
+p { text-wrap: pretty; }
+img, iframe { display: block; border: 0; }
+img { width: 100%; height: auto; object-fit: cover; filter: var(--photo-tone); background: #c3c9d3; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--color-paper); }
+.section-tint { background: var(--color-tint); }
+.section-dark { background: var(--color-base); color: var(--color-paper); }
+.phrase { display: inline-block; }
+.section-head { margin-bottom: var(--space-5); }
+.sublabel { font: 500 var(--size-note)/1.4 var(--font-body); letter-spacing: .32em; margin-bottom: var(--space-2); }
+.section-title { font-size: var(--size-l); }
+
+/* ボタン（りんごの色はここと固定バーだけに使う） */
+.actions { display: flex; flex-direction: column; gap: var(--space-2); }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-1) var(--space-3); border: 1px solid; border-radius: var(--radius); font-weight: 500; letter-spacing: .08em; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s; }
+.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.section-dark .button-primary:focus-visible, .hero .button-primary:focus-visible, .call-bar:focus-visible { outline-color: var(--color-paper); }
+.section-light .button-primary:focus-visible, .section-tint .button-primary:focus-visible { outline-color: var(--color-base); }
+.button-secondary { border-color: currentColor; }
+@media (hover: hover) {
+  .button-primary:hover { background: #863d13; }
+  .button-secondary:hover { background: var(--color-paper); color: var(--color-base); }
+  .section-light .button-secondary:hover, .section-tint .button-secondary:hover { background: var(--color-base); color: var(--color-paper); }
+}
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--color-paper); padding-top: env(safe-area-inset-top); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: none; }
+.header-name { font: 400 var(--size-body)/1.4 var(--font-heading); letter-spacing: .08em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ファーストビュー（犬が先に、待っている） */
+.header-name { font-size: 18px; letter-spacing: .06em; }
+.site-header { color: var(--color-paper); }
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; background: var(--color-base); color: var(--color-paper); isolation: isolate; }
+.hero-photo { position: absolute; inset: 0; overflow: hidden; }
+.hero-photo img { position: absolute; top: -23%; left: 0; width: 100%; height: 130%; max-width: none; object-fit: cover; object-position: 50% 50%; transform-origin: 50% 60%; animation: slow-zoom 20s ease-out forwards; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31, 36, 62,.66), rgba(31, 36, 62,.34) 32%, rgba(31, 36, 62,0) 46%), linear-gradient(0deg, rgb(31, 36, 62) 14%, rgba(31, 36, 62,.78) 30%, rgba(31, 36, 62,0) 50%); }
+@keyframes slow-zoom { to { transform: scale(1.05); } }
+.hero-title { position: absolute; z-index: 2; top: calc(68px + env(safe-area-inset-top)); left: var(--gutter); right: var(--gutter); font: 900 var(--size-name)/1.12 var(--font-heading); letter-spacing: 0; }
+.hero-title i { font-style: normal; }
+.hero-title span { display: flex; margin-inline: -.05em; }
+.hero-foot { position: absolute; z-index: 2; inset: auto 0 0; padding: 0 var(--gutter) calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.hero-catch { font: 900 min(30px, 7.8vw)/1.4 var(--font-heading); letter-spacing: .02em; }
+.hero-sub { margin-block: var(--space-1) var(--space-3); line-height: 1.7; }
+
+/* 選ばれる理由 */
+.reason-photo { margin: 0 0 var(--space-4); }
+.reason-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.reason-item { border-top: 1px solid var(--line-dark); padding-block: var(--space-3) var(--space-4); }
+.reason-item:last-child { border-bottom: 1px solid var(--line-dark); }
+.reason-number { font: 900 var(--size-body)/1.4 var(--font-heading); margin-bottom: var(--space-1); }
+.reason-item h3 { margin-bottom: var(--space-2); }
+
+/* 宿の紹介 */
+.village { padding-top: 0; }
+.village-photo { margin: 0 0 var(--space-5); }
+.village-photo img { display: block; width: 100%; height: 72svh; min-height: 400px; object-fit: cover; object-position: 50% 60%; }
+.photo-note { margin-top: var(--space-3); font-size: var(--size-note); }
+
+/* 農園 */
+.farm-photo { margin: 0 0 var(--space-5); }
+.farm-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); }
+.farm-year { margin-top: var(--space-4); border-top: 1px solid var(--line-dark); padding-top: var(--space-3); }
+.farm-year strong { display: block; font: 900 min(112px, 27vw)/1.1 var(--font-heading); letter-spacing: 0; margin-left: -.03em; }
+
+/* 宿泊案内（人と犬の料金札） */
+.tariff { margin: 0 0 var(--space-4); }
+.tariff > div { display: grid; grid-template-columns: min(96px, 24vw) 1fr; align-items: center; gap: var(--space-2); border-top: 1px solid var(--line-light); padding-block: var(--space-3); }
+.tariff > div:last-child { border-bottom: 1px solid var(--line-light); }
+.tariff dt { font: 900 min(88px, 22vw)/1.1 var(--font-heading); }
+.tariff dd { margin: 0; }
+.price { display: flex; align-items: baseline; font: 900 min(96px, 15.6vw)/1.2 var(--font-heading); letter-spacing: -.01em; white-space: nowrap; }
+.price small { font-size: 18px; letter-spacing: 0; margin-left: 4px; }
+.stay-facts { margin: 0 0 var(--space-4); }
+.stay-facts div { display: grid; grid-template-columns: 136px 1fr; padding-block: var(--space-1); }
+.stay-facts dt { font-weight: 500; }
+.stay-facts dd { margin: 0; }
+
+/* 最終CTA */
+.closing { background: var(--color-tint); padding-block: var(--section); }
+.closing-title { font-size: min(44px, 7.4vw); line-height: 1.4; letter-spacing: 0; }
+.closing-text { margin-block: var(--space-3) var(--space-4); }
+.section-title { letter-spacing: .02em; }
+.site-footer .footer-name { font-size: 24px; letter-spacing: .04em; }
+
+/* アクセス */
+.access-grid { display: grid; gap: var(--space-4); }
+.access-info > div { padding-block: var(--space-2); border-top: 1px solid var(--line-dark); }
+.access-info > div:last-child { border-bottom: 1px solid var(--line-dark); }
+.access-info dt { font-weight: 500; }
+.access-info a, .footer-info a { display: inline-flex; align-items: center; min-height: 44px; }
+.map { width: 100%; height: 400px; background: #c3c9d3; border-radius: var(--radius); }
+
+/* よくある質問 */
+.faq-list { border-top: 1px solid var(--line-dark); }
+.faq-item { border-bottom: 1px solid var(--line-dark); }
+.faq-question { width: 100%; min-height: 72px; padding: var(--space-3) 0; border: 0; background: none; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 500 16px/1.6 var(--font-body); letter-spacing: .02em; text-align: left; }
+.faq-mark { position: relative; flex: 0 0 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .2s; }
+.faq-question[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-answer { padding: 0 var(--space-4) var(--space-3) 0; }
+.faq-answer[hidden] { display: none; }
+
+/* フッター */
+.site-footer { background: var(--color-base); color: var(--color-paper); padding-block: var(--space-5) var(--space-4); border-top: 1px solid var(--line-light); }
+.footer-name { font: 400 var(--size-s)/1.4 var(--font-heading); letter-spacing: .08em; margin-bottom: var(--space-2); }
+.footer-info { font-style: normal; }
+.footer-about { margin-top: var(--space-3); }
+.footer-credit { margin-top: var(--space-4); font-size: var(--size-note); }
+
+/* スマホの固定バー */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: #fff; font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar:focus-visible { outline-offset: -8px; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); background: var(--color-base); }
+}
+
+/* フェードイン（JavaScriptが動くときだけ） */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* 背の低いスマホ */
+@media (max-width: 767px) and (max-height: 740px) {
+  .hero-title { top: 56px; }
+  .hero-foot { padding-bottom: var(--space-2); }
+  .hero-sub { margin-bottom: var(--space-2); }
+}
+
+/* タブレット以上 */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .actions { flex-direction: row; flex-wrap: wrap; }
+  .button { min-width: 304px; }
+  .site-header .container { min-height: 80px; }
+  .header-name { font-size: 20px; }
+  .hero-title { top: 104px; display: flex; justify-content: space-between; }
+  .hero-title span { display: contents; }
+  .hero-foot { padding-bottom: var(--space-4); }
+  .hero-catch { font-size: 40px; }
+  .reason-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: center; }
+  .reason-photo { margin: 0; }
+  .reason-photo img { aspect-ratio: 4 / 5; }
+  .village-photo img { height: 88svh; }
+  .village-grid { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-5); align-items: end; }
+  .farm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: center; }
+  .farm-photo { margin: 0; }
+  .farm-text .section-title { font-size: min(40px, 4.2vw); }
+  .farm-text .section-head { margin-bottom: var(--space-4); }
+  .tariff > div { grid-template-columns: 200px 1fr; padding-block: var(--space-4); }
+  .tariff dt { font-size: 120px; }
+  .price small { font-size: 24px; }
+  .stay-facts { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+  .stay-facts div { display: block; }
+  .map { height: 480px; }
+  .faq-question { font-size: 20px; }
+  .closing-title { font-size: min(52px, 6.6vw); }
+}
+@media (min-width: 1024px) {
+  .hero-photo img { top: 0; height: 100%; object-position: 50% 47.6%; }
+  .hero-photo::after { background: linear-gradient(180deg, rgba(31, 36, 62,.62), rgba(31, 36, 62,.3) 34%, rgba(31, 36, 62,0) 50%), linear-gradient(0deg, rgba(31, 36, 62,.92), rgba(31, 36, 62,.6) 22%, rgba(31, 36, 62,0) 46%); }
+  .hero-title { top: 11svh; }
+  .hero-foot { display: grid; grid-template-columns: 1fr auto; column-gap: var(--space-4); align-items: end; }
+  .hero-foot .actions { grid-column: 2; grid-row: 1 / 3; }
+  .hero-sub { margin-bottom: 0; }
+  .access-grid { grid-template-columns: 5fr 7fr; }
+  .faq .container { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); }
+  .faq .section-title { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+
+.button-primary, a.call-bar { color: #fff; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <span class="header-name">つくしファーム</span>
+    <a class="header-call" href="mailto:tukushi-farm@tonotv.com">メールで問い合わせる</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="top">
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1591225757875-f82526401ec3?q=58&amp;w=2000&amp;h=2667&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1591225757875-f82526401ec3?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1591225757875-f82526401ec3?q=58&amp;w=2000&amp;h=2667&amp;auto=format&amp;fit=crop 2000w" sizes="(min-width: 1024px) 100vw, 220vw" width="2000" height="2667" loading="eager" fetchpriority="high" alt="穂の揺れる畑の前の道に座り、口を開けてこちらを見る茶色の犬" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1581703234519-d2bbe9cc6cc1?q=58&amp;w=2000&amp;h=2667&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.6&amp;fp-z=1.1'"></div>
+    <h1 class="hero-title" aria-label="つくしファーム"><span aria-hidden="true"><i>つ</i><i>く</i><i>し</i></span><span aria-hidden="true"><i>フ</i><i>ァ</i><i>ー</i><i>ム</i></span></h1>
+    <div class="hero-foot">
+      <p class="hero-catch"><span class="phrase">遠野に、</span><span class="phrase">犬と</span><br><span class="phrase">泊まる家がある。</span></p>
+      <p class="hero-sub"><span class="phrase">1日1組・5名まで。</span><span class="phrase">犬は無料です。</span><br><span class="phrase">附馬牛町の、</span><span class="phrase">ブルーベリー農園の宿。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="mailto:tukushi-farm@tonotv.com">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reason" id="reason">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">REASON</p>
+        <h2 class="section-title"><span class="phrase">犬と泊まる宿に、</span><span class="phrase">ブルーベリーが実る。</span></h2>
+      </div>
+      <div class="reason-grid">
+        <figure class="reason-photo fade"><img src="https://images.unsplash.com/photo-1581703234519-d2bbe9cc6cc1?q=58&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.6&amp;fp-z=1.1" srcset="https://images.unsplash.com/photo-1581703234519-d2bbe9cc6cc1?q=58&amp;w=800&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.6&amp;fp-z=1.1 800w, https://images.unsplash.com/photo-1581703234519-d2bbe9cc6cc1?q=58&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.6&amp;fp-z=1.1 1200w" sizes="(min-width: 768px) 46vw, 100vw" width="1200" height="1200" loading="lazy" decoding="async" alt="木の並ぶ農園の草地に寝そべり、口を開けてこちらを見る犬" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1591793073644-75659d8d2789?q=58&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1.0'"></figure>
+        <div class="reason-list">
+          <article class="reason-item fade"><p class="reason-number">01</p><h3><span class="phrase">愛犬も、</span><span class="phrase">同じ宿で眠る。</span></h3><p>1日1組限定で、愛犬も一緒に泊まれます。犬は無料です。</p></article>
+          <article class="reason-item fade"><p class="reason-number">02</p><h3><span class="phrase">泊まる場所が、</span><span class="phrase">ブルーベリー農園。</span></h3><p>「ファーム」の名のとおり、ブルーベリー農園を併設した宿です。</p></article>
+          <article class="reason-item fade"><p class="reason-number">03</p><h3><span class="phrase">「人生の楽園」で、</span><span class="phrase">放送されました。</span></h3><p>2026年8月15日、テレビ番組「人生の楽園」で紹介された宿です。</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark village" id="village">
+    <figure class="village-photo"><img src="https://images.unsplash.com/photo-1591793073644-75659d8d2789?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1.0" srcset="https://images.unsplash.com/photo-1591793073644-75659d8d2789?q=58&amp;w=800&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1.0 800w, https://images.unsplash.com/photo-1591793073644-75659d8d2789?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1.0 1600w" sizes="100vw" width="1600" height="1600" loading="lazy" decoding="async" alt="夕日が木立のあいだから差しこむ、草の穂が揺れる野原" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1592854366537-9964ab64ad70?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;fp-z=1.0'"></figure>
+    <div class="container village-grid">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">THE VILLAGE</p>
+        <h2 class="section-title"><span class="phrase">遠野の夕暮れを、</span><span class="phrase">1組で眺める。</span></h2>
+      </div>
+      <div class="fade">
+        <p><span class="phrase">つくしファームは、</span><span class="phrase">附馬牛町の農家民宿です。</span><br><span class="phrase">お迎えするのは、</span><span class="phrase">1日1組だけ。</span><br><span class="phrase">ほかのお客さまに、</span><span class="phrase">気をつかわず過ごせます。</span><br><span class="phrase">夜の静けさも、</span><span class="phrase">1組のものです。</span></p>
+        <p class="photo-note">写真はイメージです。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 農園 -->
+  <section class="section section-tint farm" id="farm">
+    <div class="container farm-grid">
+      <figure class="farm-photo fade"><img src="https://images.unsplash.com/photo-1592854366537-9964ab64ad70?q=58&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;fp-z=1.0" srcset="https://images.unsplash.com/photo-1592854366537-9964ab64ad70?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;fp-z=1.0 800w, https://images.unsplash.com/photo-1592854366537-9964ab64ad70?q=58&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;fp-z=1.0 1200w" sizes="(min-width: 768px) 46vw, 100vw" width="1200" height="1600" loading="lazy" decoding="async" alt="葉の茂みの前で、ブルーベリーをいっぱいに入れたカップを持つ手" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1581703234519-d2bbe9cc6cc1?q=58&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.6&amp;fp-z=1.1'"></figure>
+      <div class="farm-text">
+        <div class="section-head fade">
+        <p class="sublabel" lang="en">BLUEBERRY FARM</p>
+        <h2 class="section-title"><span class="phrase">ひと粒ずつ、</span><span class="phrase">青くなるのを待つ。</span></h2>
+      </div>
+        <div class="fade">
+          <p><span class="phrase">つくしファームは、</span><span class="phrase">ブルーベリー農園でもあります。</span><br><span class="phrase">農園の今の様子は、</span><span class="phrase">メールでお尋ねください。</span></p>
+          <p class="farm-year"><strong>2018</strong>年に、農園を開きました。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-dark stay" id="stay">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">STAY</p>
+        <h2 class="section-title"><span class="phrase">人は1泊2食、</span><span class="phrase">犬はそのまま。</span></h2>
+      </div>
+      <dl class="tariff fade">
+        <div><dt>人</dt><dd>1泊2食<span class="price">9,000<small>円（税込）</small></span></dd></div>
+        <div><dt>犬</dt><dd>愛犬同伴可<span class="price">無料</span></dd></div>
+      </dl>
+      <dl class="stay-facts fade">
+        <div><dt>定員</dt><dd>1日1組・5名まで</dd></div>
+        <div><dt>チェックイン</dt><dd>15:00</dd></div>
+        <div><dt>チェックアウト</dt><dd>10:00</dd></div>
+        <div><dt>ご予約</dt><dd>メールで承ります</dd></div>
+      </dl>
+      <div class="actions">
+          <a class="button button-primary" href="mailto:tukushi-farm@tonotv.com">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-tint access" id="access">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">ACCESS</p>
+        <h2 class="section-title"><span class="phrase">附馬牛の里へ、</span><span class="phrase">犬を連れて。</span></h2>
+      </div>
+      <div class="access-grid">
+        <dl class="access-info fade">
+          <div><dt>所在地</dt><dd><span class="phrase">岩手県遠野市</span><span class="phrase">附馬牛町下附馬牛</span><span class="phrase">5地割60番地2</span></dd></div>
+          <div><dt>メールアドレス</dt><dd><a href="mailto:tukushi-farm@tonotv.com">tukushi-farm@tonotv.com</a></dd></div>
+        </dl>
+        <iframe class="map" src="https://maps.google.com/maps?q=%E5%B2%A9%E6%89%8B%E7%9C%8C%E9%81%A0%E9%87%8E%E5%B8%82%E9%99%84%E9%A6%AC%E7%89%9B%E7%94%BA%E4%B8%8B%E9%99%84%E9%A6%AC%E7%89%9B5%E5%9C%B0%E5%89%B260%E7%95%AA%E5%9C%B02+%E3%81%A4%E3%81%8F%E3%81%97%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0&amp;output=embed" title="つくしファーム（岩手県遠野市附馬牛町下附馬牛5地割60番地2）の地図" width="640" height="480" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light faq" id="faq">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">FAQ</p>
+        <h2 class="section-title"><span class="phrase">メールの前に、</span><span class="phrase">知っておきたいこと。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">犬と一緒に泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>泊まれます。愛犬同伴可の宿で、犬は無料です。ご予約のメールに、犬も一緒だとお書きください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">何組まで泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>1日1組、5名までです。1組限定なので、ほかのお客さまと重なりません。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">料金はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>1泊2食9,000円（税込）です。夕食と朝食が付きます。愛犬は無料で泊まれます。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-4">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>メールでご連絡ください。1日1組のため、泊まりたい日と人数をお書きいただくとスムーズです。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" id="contact">
+    <div class="container fade">
+      <h2 class="closing-title"><span class="phrase">遠野に、</span><span class="phrase">犬と</span><br><span class="phrase">泊まる家がある。</span></h2>
+      <p class="closing-text"><span class="phrase">泊まりたい日と、人数と、</span><span class="phrase">犬の名前を教えてください。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="mailto:tukushi-farm@tonotv.com">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">つくしファーム</p>
+    <address class="footer-info">
+      <span class="phrase">岩手県遠野市附馬牛町</span><span class="phrase">下附馬牛5地割60番地2</span><br>
+      メール <a href="mailto:tukushi-farm@tonotv.com">tukushi-farm@tonotv.com</a>
+    </address>
+    <p class="footer-about">このサイトはつくしファームの紹介ページです。写真はイメージです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" href="mailto:tukushi-farm@tonotv.com">メールで問い合わせる</a>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが動くときだけ閉じておく）
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', String(open)); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(button.getAttribute('aria-expanded') !== 'true'); });
+  });
+
+  var bar = document.querySelector('.call-bar');
+  var fades = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector('.hero'));
+
+  // 同時に見えた要素を0.1秒ずつずらして表示する
+  var fader = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fader.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fader.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
